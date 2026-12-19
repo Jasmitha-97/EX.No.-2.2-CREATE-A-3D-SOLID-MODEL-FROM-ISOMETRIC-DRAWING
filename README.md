@@ -185,9 +185,12 @@ Save the Autodesk fusion file so the finalized sketch is ready for your lab/expe
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
-Output:
+## Output:
+
 <img width="952" height="892" alt="2 2 " src="https://github.com/user-attachments/assets/16d5cc2f-afa1-482d-8c9f-cdbf08b50c93" />
-<img width="1012" height="707" alt="Screenshot 2026-11-07 124218" src="https://github.com/user-attachments/assets/b243243c-5c9e-49f7-805e-b8df36c3a2f7" />
+
+<img width="680" height="502" alt="image" src="https://github.com/user-attachments/assets/4cf1c48d-7cbe-4834-8271-b0e6b2f51c5d" />
+
 
 ## RESULT: 
 Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk fusion sketching tools, dimensions and geometric constraints.  
